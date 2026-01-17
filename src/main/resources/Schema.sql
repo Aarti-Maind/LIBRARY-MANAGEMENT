@@ -59,4 +59,15 @@ CREATE TABLE IF NOT EXISTS issue (
                                              REFERENCES book(book_id)
 );
 
+CREATE TABLE IF NOT EXISTS transactions (
+                                            id BIGINT PRIMARY KEY AUTO_INCREMENT,
+                                            student_id BIGINT NOT NULL,
+                                            book_id BIGINT NOT NULL,
+                                            issue_date DATE NOT NULL,
+                                            return_date DATE,
+                                            status VARCHAR(20),
+                                            fine_amount DOUBLE
+);
+
+
 show tables ;
